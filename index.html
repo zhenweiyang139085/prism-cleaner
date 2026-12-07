@@ -1508,6 +1508,7 @@
     frameInput.checked = settings.showFrame;
     panel.classList.toggle('hidden', !settings.panelOpen);
     document.body.classList.toggle('ui-dim', !settings.panelOpen);
+    gear.setAttribute('aria-expanded', String(settings.panelOpen));
   }
 
   gear.addEventListener('click', () => setPanel(!settings.panelOpen));
