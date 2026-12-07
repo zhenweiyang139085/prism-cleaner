@@ -673,6 +673,7 @@
       p.rot += p.vr * dt;
       if (p.kind === 'drop') {
         p.vy += 210 * dt;
+        if (p.y > PANE.y1 - 1.5) p.life = 0;
       } else if (p.kind === 'heart') {
         p.vx += Math.sin(time * 3.1 + p.seed) * 9 * dt;
         p.vy -= 5 * dt;
